@@ -1,0 +1,10 @@
+{
+  "name": "RIDERS — Ride, Food, Grocery & Parcel Super App",
+  "description": "All-in-one local mobility and delivery platform serving Ambernath, Badlapur, Ulhasnagar, and Kalyan with Bike Taxi, Auto Rickshaw, Cab, Food, Grocery, and Parcel services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
